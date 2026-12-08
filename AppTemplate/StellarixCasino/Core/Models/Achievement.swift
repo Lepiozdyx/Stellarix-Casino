@@ -54,8 +54,6 @@ enum Achievement: String, CaseIterable, Identifiable {
         }
     }
 
-    var gameCenterID: String { "stellarix.achievement.\(rawValue)" }
-
     struct Snapshot {
         var sessions: Int
         var bestPerfectRun: Int

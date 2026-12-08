@@ -181,8 +181,6 @@ struct GameView: View {
         guard summary == nil else { return }
         let s = session.summary
         let o = ProgressService.record(s, in: context)
-        if mode == .dailySupernova { GameCenterManager.shared.submitDaily(score: s.score) }
-        GameCenterManager.shared.report(o.newAchievements)
         withAnimation(.spring(response: 0.6, dampingFraction: 0.8)) {
             summary = s
             outcome = o

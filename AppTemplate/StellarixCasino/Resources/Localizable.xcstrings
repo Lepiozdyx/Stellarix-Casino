@@ -125,9 +125,6 @@
     "Daily Supernova" : {
       "shouldTranslate" : false
     },
-    "Game Center" : {
-      "shouldTranslate" : false
-    },
     "Gravity Shift" : {
       "shouldTranslate" : false
     },
@@ -316,12 +313,12 @@
         }
       }
     },
-    "В профиле нажми «Сбросить прогресс», чтобы удалить локальный игровой профиль, статистику и созвездия. Настройки приложения и ранее отправленные в Game Center результаты и достижения сохраняются." : {
+    "В профиле нажми «Сбросить прогресс», чтобы удалить локальный игровой профиль, статистику и созвездия. Настройки приложения сохраняются." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap Reset progress in Profile to delete your local player profile, statistics, and constellations. This leaves your app settings and any scores or achievements already sent to Game Center in place."
+            "value" : "Tap Reset progress in Profile to delete your local player profile, statistics, and constellations. Your app settings are kept."
           }
         }
       }
@@ -582,16 +579,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "If gambling causes problems for you or someone close to you, reach out for support."
-          }
-        }
-      }
-    },
-    "Если ты вошёл в Game Center, игра может показывать твоё игровое имя и отправлять в сервис Apple результаты ежедневного испытания и полученные достижения. Эти данные обрабатывает Apple по своей политике конфиденциальности. Для игры и локального прогресса вход необязателен." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If you sign in to Game Center, the app can display your player name and send your daily challenge scores and earned achievements to Apple’s service. Apple handles that data under its privacy policy. Signing in is optional for playing and saving local progress."
           }
         }
       }
@@ -1132,16 +1119,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "START TUTORIAL"
-          }
-        }
-      }
-    },
-    "Не выполнен вход. Игра полностью работает и без Game Center — прогресс хранится на устройстве." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Not signed in. The game works fully without Game Center; progress is stored on this device."
           }
         }
       }
@@ -1706,12 +1683,12 @@
         }
       }
     },
-    "Пять раундов из разных режимов. Комбинации одинаковые у всех игроков в этот день — сравни результат в таблице лидеров Game Center." : {
+    "Пять раундов из разных режимов. Комбинации меняются каждый день." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Five rounds from different modes. Every player gets the same combinations that day. Compare your score on the Game Center leaderboard."
+            "value" : "Five rounds from different modes. The combinations change every day."
           }
         }
       }
@@ -2042,16 +2019,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Page %lld of %lld"
-          }
-        }
-      }
-    },
-    "Таблица лидеров и достижения" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leaderboard and achievements"
           }
         }
       }

@@ -58,7 +58,6 @@ struct LobbyView: View {
         }
         .onAppear {
             _ = ProgressService.profile(in: context)
-            GameCenterManager.shared.authenticate()
             drawPath = 0
             withAnimation(.easeInOut(duration: 1.6)) { drawPath = 1 }
         }

@@ -15,7 +15,6 @@ struct ProfileView: View {
 
     @State private var confirmReset = false
     @State private var showPrivacyPolicy = false
-    private let gameCenter = GameCenterManager.shared
 
     var body: some View {
         ZStack {
@@ -55,17 +54,6 @@ struct ProfileView: View {
                         }
                         actionRow("Сбросить прогресс", icon: "trash.fill", color: Theme.danger) {
                             confirmReset = true
-                        }
-                    }
-
-                    section("Game Center") {
-                        if gameCenter.isAuthenticated {
-                            Label(gameCenter.playerName ?? "Game Center", systemImage: "person.crop.circle.badge.checkmark")
-                                .foregroundStyle(Theme.success)
-                            actionRow("Таблица лидеров и достижения", icon: "trophy.fill") { gameCenter.showDashboard() }
-                        } else {
-                            Text("Не выполнен вход. Игра полностью работает и без Game Center — прогресс хранится на устройстве.")
-                                .font(.stxCallout).foregroundStyle(Theme.textSecondary)
                         }
                     }
 

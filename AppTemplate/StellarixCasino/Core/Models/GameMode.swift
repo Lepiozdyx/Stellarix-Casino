@@ -41,7 +41,7 @@ enum GameMode: String, CaseIterable, Identifiable, Codable {
     var howTo: LocalizedStringResource {
         switch self {
         case .dailySupernova:
-            "Пять раундов из разных режимов. Комбинации одинаковые у всех игроков в этот день — сравни результат в таблице лидеров Game Center."
+            "Пять раундов из разных режимов. Комбинации меняются каждый день."
         case .orbitRecall:
             "Барабаны показывают комбинацию на несколько секунд и гаснут. Выбери символы в том же порядке. С ростом уровня барабанов становится больше, а время показа короче."
         case .launchSequence:
