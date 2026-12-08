@@ -1,0 +1,2258 @@
+{
+  "sourceLanguage" : "ru",
+  "strings" : {
+    "" : {
+      "shouldTranslate" : false
+    },
+    "—" : {
+      "shouldTranslate" : false
+    },
+    "%@ с" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ s"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "shouldTranslate" : false
+    },
+    "+%lld" : {
+      "shouldTranslate" : false
+    },
+    "3 энергоячейки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 energy cells"
+          }
+        }
+      }
+    },
+    "5 раундов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5 rounds"
+          }
+        }
+      }
+    },
+    "7" : {
+      "shouldTranslate" : false
+    },
+    "7 дней в полёте" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 days in flight"
+          }
+        }
+      }
+    },
+    "10 мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 min"
+          }
+        }
+      }
+    },
+    "10 орбит без ошибок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 flawless orbits"
+          }
+        }
+      }
+    },
+    "10 раундов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 rounds"
+          }
+        }
+      }
+    },
+    "20 мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "20 min"
+          }
+        }
+      }
+    },
+    "30 мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 min"
+          }
+        }
+      }
+    },
+    "45 мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "45 min"
+          }
+        }
+      }
+    },
+    "Anomaly" : {
+      "shouldTranslate" : false
+    },
+    "Constellation" : {
+      "shouldTranslate" : false
+    },
+    "Daily Supernova" : {
+      "shouldTranslate" : false
+    },
+    "Game Center" : {
+      "shouldTranslate" : false
+    },
+    "Gravity Shift" : {
+      "shouldTranslate" : false
+    },
+    "Launch Sequence" : {
+      "shouldTranslate" : false
+    },
+    "Orbit Recall" : {
+      "shouldTranslate" : false
+    },
+    "SPIN" : {
+      "shouldTranslate" : false
+    },
+    "STELLARIX" : {
+      "shouldTranslate" : false
+    },
+    "Stellarix Casino — тренажёр когнитивных навыков в эстетике космического слот-автомата. В приложении нет реальных денег, ставок, покупок и призов. Звёздные фишки — только игровые очки, их нельзя купить, вывести или обменять." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellarix Casino is a cognitive skills trainer styled as a space slot machine. There is no real money, betting, purchases or prizes. Star chips are only game points; they cannot be bought, withdrawn or exchanged."
+          }
+        }
+      }
+    },
+    "Stellarix Casino работает офлайн и не требует собственного аккаунта. В приложении нет рекламы, аналитики и отслеживания." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellarix Casino works offline without a separate account. The app does not use ads, analytics, or tracking."
+          }
+        }
+      }
+    },
+    "Stellarix Casino. Крути звёзды. Прокачивай память." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellarix Casino. Spin the stars. Train your memory."
+          }
+        }
+      }
+    },
+    "Андромеда" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andromeda"
+          }
+        }
+      }
+    },
+    "Аномалия была здесь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The anomaly was here"
+          }
+        }
+      }
+    },
+    "Аномалия найдена!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anomaly found!"
+          }
+        }
+      }
+    },
+    "Барабан вращается" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reel is spinning"
+          }
+        }
+      }
+    },
+    "Барабаны вращаются…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reels are spinning…"
+          }
+        }
+      }
+    },
+    "Барабаны вращаются… Приготовься смотреть внимательно!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reels are spinning… Get ready to watch closely!"
+          }
+        }
+      }
+    },
+    "Барабаны останавливаются по одному в случайном порядке — как отсчёт перед стартом. Повтори символы в том порядке, в котором барабаны ОСТАНОВИЛИСЬ." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reels stop one by one in random order, like a launch countdown. Repeat the symbols in the order the reels STOPPED."
+          }
+        }
+      }
+    },
+    "Барабаны погасли. Что там было? Выбери символы по порядку." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The reels went dark. What was there? Pick the symbols in order."
+          }
+        }
+      }
+    },
+    "Барабаны показывают комбинацию на несколько секунд и гаснут. Выбери символы в том же порядке. С ростом уровня барабанов становится больше, а время показа короче." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The reels show a combination for a few seconds, then go dark. Pick the symbols in the same order. As you level up, there are more reels and less time to look."
+          }
+        }
+      }
+    },
+    "Барабаны показывают комбинацию на несколько секунд, потом гаснут. Восстанови её по памяти. Чем дальше, тем сложнее." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The reels show a combination for a few seconds, then go dark. Rebuild it from memory. It gets harder as you go."
+          }
+        }
+      }
+    },
+    "Было" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before"
+          }
+        }
+      }
+    },
+    "В галактику" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To the galaxy"
+          }
+        }
+      }
+    },
+    "В галактику!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To the galaxy!"
+          }
+        }
+      }
+    },
+    "В Звёздный атлас добавлено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added to the Star Atlas"
+          }
+        }
+      }
+    },
+    "В профиле нажми «Сбросить прогресс», чтобы удалить локальный игровой профиль, статистику и созвездия. Настройки приложения и ранее отправленные в Game Center результаты и достижения сохраняются." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap Reset progress in Profile to delete your local player profile, statistics, and constellations. This leaves your app settings and any scores or achievements already sent to Game Center in place."
+          }
+        }
+      }
+    },
+    "Вега" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vega"
+          }
+        }
+      }
+    },
+    "Версия %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@"
+          }
+        }
+      }
+    },
+    "Вибрация" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haptics"
+          }
+        }
+      }
+    },
+    "Внешние сайты" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "External websites"
+          }
+        }
+      }
+    },
+    "Восстанови комбинацию по памяти" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rebuild the combination from memory"
+          }
+        }
+      }
+    },
+    "Вот каким было созвездие" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This was the constellation"
+          }
+        }
+      }
+    },
+    "ВРАЩЕНИЕ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SPINNING"
+          }
+        }
+      }
+    },
+    "Выбери символы в порядке ОСТАНОВКИ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick symbols in STOP order"
+          }
+        }
+      }
+    },
+    "Выйти без сохранения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit without saving"
+          }
+        }
+      }
+    },
+    "Галактика" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Galaxy"
+          }
+        }
+      }
+    },
+    "Где теперь этот символ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Where is this symbol now?"
+          }
+        }
+      }
+    },
+    "Глубокий космос" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deep space"
+          }
+        }
+      }
+    },
+    "ГОТОВ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "READY"
+          }
+        }
+      }
+    },
+    "Готово" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Гравитация сдвигает барабаны влево на %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gravity shifts the reels left by %lld"
+          }
+        }
+      }
+    },
+    "Гравитация сдвигает барабаны вправо на %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gravity shifts the reels right by %lld"
+          }
+        }
+      }
+    },
+    "Дальше" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        }
+      }
+    },
+    "Данные на устройстве" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data on your device"
+          }
+        }
+      }
+    },
+    "День" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Day"
+          }
+        }
+      }
+    },
+    "До уровня %lld: %lld XP" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To level %lld: %lld XP"
+          }
+        }
+      }
+    },
+    "Добро пожаловать на Stellarix" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Stellarix"
+          }
+        }
+      }
+    },
+    "Достигни 5 уровня пилота" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reach pilot level 5"
+          }
+        }
+      }
+    },
+    "Достижения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Achievements"
+          }
+        }
+      }
+    },
+    "Дракон" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Draco"
+          }
+        }
+      }
+    },
+    "Ежедневный челлендж для всех пилотов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A daily challenge for all pilots"
+          }
+        }
+      }
+    },
+    "Если азартные игры доставляют тебе или близким проблемы, обратись за поддержкой." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If gambling causes problems for you or someone close to you, reach out for support."
+          }
+        }
+      }
+    },
+    "Если ты вошёл в Game Center, игра может показывать твоё игровое имя и отправлять в сервис Apple результаты ежедневного испытания и полученные достижения. Эти данные обрабатывает Apple по своей политике конфиденциальности. Для игры и локального прогресса вход необязателен." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you sign in to Game Center, the app can display your player name and send your daily challenge scores and earned achievements to Apple’s service. Apple handles that data under its privacy policy. Signing in is optional for playing and saving local progress."
+          }
+        }
+      }
+    },
+    "Ещё 10 минут" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 more minutes"
+          }
+        }
+      }
+    },
+    "Ещё раз" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Again"
+          }
+        }
+      }
+    },
+    "Заверши первый полёт, и здесь появятся графики точности, скорости и индекс памяти." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish your first flight to see accuracy and speed charts and your memory index here."
+          }
+        }
+      }
+    },
+    "Заверши свою первую игровую сессию" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish your first game session"
+          }
+        }
+      }
+    },
+    "Завершить и сохранить результат" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish and save result"
+          }
+        }
+      }
+    },
+    "Завершить полёт?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End the flight?"
+          }
+        }
+      }
+    },
+    "Закрыть" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "ЗАПОМНИ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MEMORIZE"
+          }
+        }
+      }
+    },
+    "Запомни каждый символ!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember every symbol!"
+          }
+        }
+      }
+    },
+    "Запомни комбинацию и восстанови её" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the combination and rebuild it"
+          }
+        }
+      }
+    },
+    "Запомни комбинацию. Реактор перезапустится, и один символ изменится. Найди барабан с аномалией." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the combination. The reactor will restart and one symbol will change. Find the reel with the anomaly."
+          }
+        }
+      }
+    },
+    "Запомни позиции!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the positions!"
+          }
+        }
+      }
+    },
+    "Запомни символы!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the symbols!"
+          }
+        }
+      }
+    },
+    "Запомни символы! У тебя 3 секунды." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the symbols! You have 3 seconds."
+          }
+        }
+      }
+    },
+    "Запомни форму созвездия!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember the constellation shape!"
+          }
+        }
+      }
+    },
+    "Запомни, где стоит каждый символ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember where each symbol is"
+          }
+        }
+      }
+    },
+    "Запомни, где стоит каждый символ. Гравитация сдвинет барабаны на 1–2 позиции по кругу — укажи, где теперь нужный символ." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember where each symbol is. Gravity will rotate the reels by 1–2 positions. Point to where the asked symbol is now."
+          }
+        }
+      }
+    },
+    "Запускает барабаны" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starts the reels"
+          }
+        }
+      }
+    },
+    "Запусти обсерваторию" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch the observatory"
+          }
+        }
+      }
+    },
+    "Запусти реактор и запомни комбинацию" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start the reactor and remember the combination"
+          }
+        }
+      }
+    },
+    "Зачем это нужно" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why it matters"
+          }
+        }
+      }
+    },
+    "Звёздные фишки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Star chips"
+          }
+        }
+      }
+    },
+    "Звёздный атлас" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Star Atlas"
+          }
+        }
+      }
+    },
+    "Звук" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sound"
+          }
+        }
+      }
+    },
+    "Игра сохраняет игровой профиль, очки, статистику полётов, достижения, созвездия и настройки в локальном хранилище приложения. Когда включён параллакс, наклон iPhone используется для движения звёздного фона. Показания датчиков не сохраняются и не отправляются." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app saves your player profile, points, flight statistics, achievements, constellations, and settings in its local storage. When parallax is enabled, the app uses your iPhone’s tilt to move the starfield. Sensor readings are neither saved nor sent."
+          }
+        }
+      }
+    },
+    "Идеально! Память в форме" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perfect! Your memory is in shape"
+          }
+        }
+      }
+    },
+    "Индекс памяти" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memory index"
+          }
+        }
+      }
+    },
+    "Каждая ошибка тратит одну ячейку. Закончились — полёт завершён." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each mistake uses one cell. When they run out, the flight ends."
+          }
+        }
+      }
+    },
+    "Как играть" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to play"
+          }
+        }
+      }
+    },
+    "Какой барабан изменился? Нажми на него" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Which reel changed? Tap it"
+          }
+        }
+      }
+    },
+    "Карта галактики" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Galaxy map"
+          }
+        }
+      }
+    },
+    "Картограф" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartographer"
+          }
+        }
+      }
+    },
+    "Кассиопея" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cassiopeia"
+          }
+        }
+      }
+    },
+    "Командир флота" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fleet commander"
+          }
+        }
+      }
+    },
+    "Комета" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comet"
+          }
+        }
+      }
+    },
+    "Космос ошибок не боится, ещё раз!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Space forgives mistakes. Try again!"
+          }
+        }
+      }
+    },
+    "Кристалл" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crystal"
+          }
+        }
+      }
+    },
+    "Крути звёзды. Прокачивай память." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spin the stars. Train your memory."
+          }
+        }
+      }
+    },
+    "Лебедь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cygnus"
+          }
+        }
+      }
+    },
+    "Лира" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyra"
+          }
+        }
+      }
+    },
+    "Луна" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moon"
+          }
+        }
+      }
+    },
+    "Лучшая серия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best streak"
+          }
+        }
+      }
+    },
+    "Макс. последовательность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max sequence"
+          }
+        }
+      }
+    },
+    "На поле 4×5 загорятся звёзды и соединятся линиями. Когда линии погаснут, проведи пальцем по тем же клеткам в том же порядке. Собранные созвездия попадают в твой Звёздный атлас." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stars light up on a 4×5 board and connect with lines. When the lines fade, trace the same cells in the same order. Completed constellations go to your Star Atlas."
+          }
+        }
+      }
+    },
+    "Нажми SPIN или потяни рычаг" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap SPIN or pull the lever"
+          }
+        }
+      }
+    },
+    "Нажми SPIN или потяни рычаг тяги вниз." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap SPIN or pull the thrust lever down."
+          }
+        }
+      }
+    },
+    "Нажми на барабан с аномалией" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the reel with the anomaly"
+          }
+        }
+      }
+    },
+    "Нажми на нужный барабан" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the right reel"
+          }
+        }
+      }
+    },
+    "Нажми, чтобы продолжить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to continue"
+          }
+        }
+      }
+    },
+    "Нажми, чтобы пропустить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to skip"
+          }
+        }
+      }
+    },
+    "Найди символ, который изменился" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find the symbol that changed"
+          }
+        }
+      }
+    },
+    "Настраиваем телескоп…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuning the telescope…"
+          }
+        }
+      }
+    },
+    "Настройки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "НАЧАТЬ ОБУЧЕНИЕ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "START TUTORIAL"
+          }
+        }
+      }
+    },
+    "Не выполнен вход. Игра полностью работает и без Game Center — прогресс хранится на устройстве." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not signed in. The game works fully without Game Center; progress is stored on this device."
+          }
+        }
+      }
+    },
+    "НЛО" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UFO"
+          }
+        }
+      }
+    },
+    "Нова предложит перерыв, когда непрерывная игра достигнет этого времени." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova will suggest a break after this much continuous play."
+          }
+        }
+      }
+    },
+    "Нова: " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova: "
+          }
+        }
+      }
+    },
+    "Новая станция" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New station"
+          }
+        }
+      }
+    },
+    "Новое достижение" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New achievement"
+          }
+        }
+      }
+    },
+    "Новые созвездия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New constellations"
+          }
+        }
+      }
+    },
+    "Новый уровень пилота: %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New pilot level: %lld"
+          }
+        }
+      }
+    },
+    "Новый челлендж уже ждёт. Одинаковый для всех пилотов." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A new challenge is waiting. The same for every pilot."
+          }
+        }
+      }
+    },
+    "О приложении" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        }
+      }
+    },
+    "Обучение и прогресс" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutorial and progress"
+          }
+        }
+      }
+    },
+    "Он был здесь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It was here"
+          }
+        }
+      }
+    },
+    "Опыт пилота" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilot XP"
+          }
+        }
+      }
+    },
+    "Опыт повышает уровень пилота и открывает новые режимы на карте галактики." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XP raises your pilot level and unlocks new modes on the galaxy map."
+          }
+        }
+      }
+    },
+    "Орион" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orion"
+          }
+        }
+      }
+    },
+    "Ответ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Answer"
+          }
+        }
+      }
+    },
+    "Откроется на уровне %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlocks at level %lld"
+          }
+        }
+      }
+    },
+    "Открывай созвездия-уровни, держи серию дней и следи за индексом памяти. 5–10 минут в день достаточно." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock constellation levels, keep your daily streak and track your memory index. 5–10 minutes a day is enough."
+          }
+        }
+      }
+    },
+    "Отлично! +100 звёздных фишек." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Great! +100 star chips."
+          }
+        }
+      }
+    },
+    "Отличный полёт!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Great flight!"
+          }
+        }
+      }
+    },
+    "Отмена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Отмечено звёзд: %lld из %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stars marked: %lld of %lld"
+          }
+        }
+      }
+    },
+    "Отсчёт пошёл… запоминай порядок!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Countdown started… remember the order!"
+          }
+        }
+      }
+    },
+    "Очки за точность и скорость. Это игровой счёт, а не деньги." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Points for accuracy and speed. This is a game score, not money."
+          }
+        }
+      }
+    },
+    "Параллакс от наклона" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tilt parallax"
+          }
+        }
+      }
+    },
+    "Пегас" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pegasus"
+          }
+        }
+      }
+    },
+    "Первая сверхновая" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First supernova"
+          }
+        }
+      }
+    },
+    "Перезапуск реактора… ищи аномалию" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reactor restarting… look for the anomaly"
+          }
+        }
+      }
+    },
+    "Персей" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perseus"
+          }
+        }
+      }
+    },
+    "Пилот памяти" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memory pilot"
+          }
+        }
+      }
+    },
+    "Планета" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Planet"
+          }
+        }
+      }
+    },
+    "Повтори форму созвездия пальцем" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trace the constellation shape"
+          }
+        }
+      }
+    },
+    "Поехали" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let’s go"
+          }
+        }
+      }
+    },
+    "Пока пусто" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing yet"
+          }
+        }
+      }
+    },
+    "Поле созвездия 4 на 5" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Constellation board, 4 by 5"
+          }
+        }
+      }
+    },
+    "Полётов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flights"
+          }
+        }
+      }
+    },
+    "Политика конфиденциальности" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy policy"
+          }
+        }
+      }
+    },
+    "Получено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlocked"
+          }
+        }
+      }
+    },
+    "Полярис" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Polaris"
+          }
+        }
+      }
+    },
+    "Помощь при игровой зависимости" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gambling addiction help"
+          }
+        }
+      }
+    },
+    "Пора на перерыв, пилот" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time for a break, pilot"
+          }
+        }
+      }
+    },
+    "Последнее: как устроен полёт." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last thing: how a flight works."
+          }
+        }
+      }
+    },
+    "Почти! Вот правильный ответ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Almost! Here is the right answer"
+          }
+        }
+      }
+    },
+    "Правила полёта" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flight rules"
+          }
+        }
+      }
+    },
+    "Привет, пилот! Я Нова, твой крупье на станции Stellarix. Покажу, как тут тренируют память." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hi, pilot! I’m Nova, your croupier on Stellarix station. Let me show you how we train memory here."
+          }
+        }
+      }
+    },
+    "Пробный полёт" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trial flight"
+          }
+        }
+      }
+    },
+    "Проведи пальцем по тем же звёздам" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trace the same stars"
+          }
+        }
+      }
+    },
+    "Прогресс %lld процентов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Progress %lld percent"
+          }
+        }
+      }
+    },
+    "Продолжить полёт" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue flight"
+          }
+        }
+      }
+    },
+    "Пройди 10 раундов подряд без единой ошибки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear 10 rounds in a row without a mistake"
+          }
+        }
+      }
+    },
+    "Пройти обучение снова" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replay tutorial"
+          }
+        }
+      }
+    },
+    "ПРОМАХ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MISS"
+          }
+        }
+      }
+    },
+    "Пропустить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "Пространственная память: куда всё сдвинулось?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spatial memory: where did everything move?"
+          }
+        }
+      }
+    },
+    "Профиль" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile"
+          }
+        }
+      }
+    },
+    "Пульсар" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulsar"
+          }
+        }
+      }
+    },
+    "Пять раундов из разных режимов. Комбинации одинаковые у всех игроков в этот день — сравни результат в таблице лидеров Game Center." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Five rounds from different modes. Every player gets the same combinations that day. Compare your score on the Game Center leaderboard."
+          }
+        }
+      }
+    },
+    "Разминка завершена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warm-up complete"
+          }
+        }
+      }
+    },
+    "Ракета" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rocket"
+          }
+        }
+      }
+    },
+    "Раунд %lld из %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Round %lld of %lld"
+          }
+        }
+      }
+    },
+    "Раунды" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rounds"
+          }
+        }
+      }
+    },
+    "Рекорд: %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best: %lld"
+          }
+        }
+      }
+    },
+    "Рекорды станций" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Station records"
+          }
+        }
+      }
+    },
+    "Рычаг тяги" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thrust lever"
+          }
+        }
+      }
+    },
+    "Сбросить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset"
+          }
+        }
+      }
+    },
+    "Сбросить весь прогресс?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset all progress?"
+          }
+        }
+      }
+    },
+    "Сбросить прогресс" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset progress"
+          }
+        }
+      }
+    },
+    "Сверхновая" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supernova"
+          }
+        }
+      }
+    },
+    "Сверхновая!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supernova!"
+          }
+        }
+      }
+    },
+    "Сделать перерыв" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Take a break"
+          }
+        }
+      }
+    },
+    "Сегодня: %lld фишек. Можно улучшить!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today: %lld chips. You can beat it!"
+          }
+        }
+      }
+    },
+    "Секунды" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seconds"
+          }
+        }
+      }
+    },
+    "Серия дней" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Day streak"
+          }
+        }
+      }
+    },
+    "Серия: %lld дн." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Streak: %lld d"
+          }
+        }
+      }
+    },
+    "Символы и порядок остановки барабанов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbols and reel stop order"
+          }
+        }
+      }
+    },
+    "Сириус" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sirius"
+          }
+        }
+      }
+    },
+    "Скрытый барабан %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidden reel %lld"
+          }
+        }
+      }
+    },
+    "Следи, в каком порядке остановятся барабаны" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Watch the order in which the reels stop"
+          }
+        }
+      }
+    },
+    "Собери 20 созвездий в Звёздном атласе" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collect 20 constellations in the Star Atlas"
+          }
+        }
+      }
+    },
+    "Собирай созвездия на станции Constellation — каждое попадёт сюда со своим именем и датой." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collect constellations at the Constellation station. Each one lands here with its name and date."
+          }
+        }
+      }
+    },
+    "Созвездие «%@» в атласе!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Constellation “%@” added to the atlas!"
+          }
+        }
+      }
+    },
+    "Среднее время ответа, с" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average response time, s"
+          }
+        }
+      }
+    },
+    "Ссылка на помощь при игровой зависимости открывает сторонний сайт в браузере. Когда ты посещаешь этот сайт, действует его политика конфиденциальности." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The gambling support link opens a third-party site in your browser. Its privacy policy applies when you visit it."
+          }
+        }
+      }
+    },
+    "Стало" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After"
+          }
+        }
+      }
+    },
+    "Станция откроется на уровне пилота %lld. А пока можно совершить пробный полёт из 3 раундов." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This station unlocks at pilot level %lld. Meanwhile, you can take a 3-round trial flight."
+          }
+        }
+      }
+    },
+    "Старт" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
+    "Статистика" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stats"
+          }
+        }
+      }
+    },
+    "Статистика памяти" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memory stats"
+          }
+        }
+      }
+    },
+    "Стереть последний" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete last"
+          }
+        }
+      }
+    },
+    "Страница %lld из %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page %lld of %lld"
+          }
+        }
+      }
+    },
+    "Таблица лидеров и достижения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leaderboard and achievements"
+          }
+        }
+      }
+    },
+    "Таймер сессии" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Session timer"
+          }
+        }
+      }
+    },
+    "Твой путь по галактике" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your path through the galaxy"
+          }
+        }
+      }
+    },
+    "Точно в цель!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right on target!"
+          }
+        }
+      }
+    },
+    "ТОЧНО!" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PERFECT!"
+          }
+        }
+      }
+    },
+    "Точность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accuracy"
+          }
+        }
+      }
+    },
+    "Точность по дням" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accuracy by day"
+          }
+        }
+      }
+    },
+    "Тренируйся 7 дней подряд" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Train 7 days in a row"
+          }
+        }
+      }
+    },
+    "Тренируйся каждый день, чтобы двигатель не остыл." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Train every day to keep the engine warm."
+          }
+        }
+      }
+    },
+    "Туманность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebula"
+          }
+        }
+      }
+    },
+    "Ты в полёте уже %lld минут. Короткий отдых помогает памяти закрепить результат — мозг лучше запоминает с паузами." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’ve been flying for %lld minutes. A short rest helps your memory lock in progress. The brain learns better with pauses."
+          }
+        }
+      }
+    },
+    "Ты привык следить за барабанами. Направим это внимание на пользу: запоминай символы, порядок и позиции, и твоя память будет становиться сильнее." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You’re used to watching reels. Let’s put that attention to good use: remember symbols, order and positions, and your memory will grow stronger."
+          }
+        }
+      }
+    },
+    "Удаление прогресса" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deleting progress"
+          }
+        }
+      }
+    },
+    "Удержи в памяти последовательность из 6 символов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold a 6-symbol sequence in memory"
+          }
+        }
+      }
+    },
+    "УР." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LV"
+          }
+        }
+      }
+    },
+    "Уровень пилота %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilot level %lld"
+          }
+        }
+      }
+    },
+    "Уровень, фишки, статистика, достижения и Звёздный атлас будут удалены. Это действие нельзя отменить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your level, chips, stats, achievements and Star Atlas will be deleted. This cannot be undone."
+          }
+        }
+      }
+    },
+    "Феникс" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phoenix"
+          }
+        }
+      }
+    },
+    "Хороший старт" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Good start"
+          }
+        }
+      }
+    },
+    "Энергоячейки: %lld из %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Energy cells: %lld of %lld"
+          }
+        }
+      }
+    },
+    "Это тренажёр памяти в стиле космического слот-автомата. Здесь не ставят деньги: здесь тренируют мозг." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is a memory trainer styled as a space slot machine. No money is bet here. Here you train your brain."
+          }
+        }
+      }
+    },
+    "Язык" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
