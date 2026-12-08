@@ -153,12 +153,15 @@
         }
       }
     },
-    "Stellarix Casino работает офлайн и не требует собственного аккаунта. В приложении нет рекламы, аналитики и отслеживания." : {
+    "AppsFlyer" : {
+      "shouldTranslate" : false
+    },
+    "AppsFlyer получает сведения о запуске приложения, идентификаторы установки и устройства и технические данные для измерения установок и эффективности рекламных кампаний. Доступ к рекламному идентификатору зависит от разрешения на отслеживание в настройках iOS." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stellarix Casino works offline without a separate account. The app does not use ads, analytics, or tracking."
+            "value" : "AppsFlyer receives app launch information, installation and device identifiers, and technical data to measure installs and advertising campaign performance. Access to the advertising identifier depends on your tracking permission in iOS Settings."
           }
         }
       }
@@ -1149,6 +1152,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "UFO"
+          }
+        }
+      }
+    },
+    "В нативном режиме Stellarix Casino для игры не нужны интернет или регистрация. Для загрузки встроенных веб-страниц нужен интернет." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In native mode, you can play Stellarix Casino offline without signing up. In-app web pages require an internet connection."
           }
         }
       }

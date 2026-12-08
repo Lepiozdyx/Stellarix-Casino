@@ -1,6 +1,6 @@
 import Testing
 import Foundation
-@testable import StellarixCasino
+@testable import AppTemplate
 
 struct GameEngineTests {
     @Test func combinationRespectsLengthAndPool() {

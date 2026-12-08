@@ -11,6 +11,16 @@
 		CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		D0A8BBDF2B09000100000008 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CE71152C2E6F0AB000BFCB5A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE7115332E6F0AB000BFCB5A;
+			remoteInfo = AppTemplate;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		CE71156C2E6F168000BFCB5A /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -29,6 +39,8 @@
 		CE7115A42E6F181600BFCB5A /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		CEF3187B2E72A659004E27D7 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
 		FA41E52630C8471D000CFA91 /* StellarixCasino.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StellarixCasino.entitlements; sourceTree = "<group>"; };
+		D0A8BBDF2B09000100000001 /* StellarixCasinoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StellarixCasinoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0A8BBDF2B0900010000000B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -53,6 +65,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D0A8BBDF2B09000100000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -61,6 +80,7 @@
 			children = (
 				FA41E54F30C84734000CFA91 /* StellarixCasinoTests */,
 				FA41E52630C8471D000CFA91 /* StellarixCasino.entitlements */,
+				D0A8BBDF2B0900010000000B /* Info.plist */,
 				CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */,
 				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
 				CE7115352E6F0AB000BFCB5A /* Products */,
@@ -72,6 +92,7 @@
 			isa = PBXGroup;
 			children = (
 				CE7115342E6F0AB000BFCB5A /* AppTemplate.app */,
+				D0A8BBDF2B09000100000001 /* StellarixCasinoTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -102,7 +123,6 @@
 			);
 			fileSystemSynchronizedGroups = (
 				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
-				FA41E54F30C84734000CFA91 /* StellarixCasinoTests */,
 			);
 			name = AppTemplate;
 			packageProductDependencies = (
@@ -111,6 +131,27 @@
 			productName = AppTemplate;
 			productReference = CE7115342E6F0AB000BFCB5A /* AppTemplate.app */;
 			productType = "com.apple.product-type.application";
+		};
+		D0A8BBDF2B09000100000002 /* StellarixCasinoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0A8BBDF2B09000100000005 /* Build configuration list for PBXNativeTarget "StellarixCasinoTests" */;
+			buildPhases = (
+				D0A8BBDF2B09000100000003 /* Sources */,
+				D0A8BBDF2B09000100000004 /* Frameworks */,
+				D0A8BBDF2B0900010000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D0A8BBDF2B09000100000009 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				FA41E54F30C84734000CFA91 /* StellarixCasinoTests */,
+			);
+			name = StellarixCasinoTests;
+			productName = StellarixCasinoTests;
+			productReference = D0A8BBDF2B09000100000001 /* StellarixCasinoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -124,6 +165,14 @@
 				TargetAttributes = {
 					CE7115332E6F0AB000BFCB5A = {
 						CreatedOnToolsVersion = 16.4;
+						SystemCapabilities = {
+							com.apple.GameCenter = {
+								enabled = 1;
+							};
+						};
+					};
+					D0A8BBDF2B09000100000002 = {
+						TestTargetID = CE7115332E6F0AB000BFCB5A;
 					};
 				};
 			};
@@ -133,6 +182,7 @@
 			knownRegions = (
 				en,
 				Base,
+				ru,
 			);
 			mainGroup = CE71152B2E6F0AB000BFCB5A;
 			minimizedProjectReferenceProxies = 1;
@@ -145,6 +195,7 @@
 			projectRoot = "";
 			targets = (
 				CE7115332E6F0AB000BFCB5A /* AppTemplate */,
+				D0A8BBDF2B09000100000002 /* StellarixCasinoTests */,
 			);
 		};
 /* End PBXProject section */
@@ -158,6 +209,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D0A8BBDF2B0900010000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -168,7 +226,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D0A8BBDF2B09000100000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D0A8BBDF2B09000100000009 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE7115332E6F0AB000BFCB5A /* AppTemplate */;
+			targetProxy = D0A8BBDF2B09000100000008 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */ = {
@@ -215,7 +288,6 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_ENTITLEMENTS = /Users/user/Documents/Sources/AppTemplate/Entitlements.entitlements;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = TZCUKDMG3L;
@@ -281,7 +353,6 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_ENTITLEMENTS = /Users/user/Documents/Sources/AppTemplate/Entitlements.entitlements;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = TZCUKDMG3L;
@@ -312,18 +383,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Entitlements.entitlements;
+				CODE_SIGN_ENTITLEMENTS = StellarixCasino.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Stellarix Casino";
-				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIStatusBarHidden = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -347,18 +412,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Entitlements.entitlements;
+				CODE_SIGN_ENTITLEMENTS = StellarixCasino.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Stellarix Casino";
-				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIStatusBarHidden = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -374,6 +433,38 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D0A8BBDF2B09000100000006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stellarix.casix.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AppTemplate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AppTemplate";
+			};
+			name = Debug;
+		};
+		D0A8BBDF2B09000100000007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				PRODUCT_BUNDLE_IDENTIFIER = com.stellarix.casix.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AppTemplate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AppTemplate";
 			};
 			name = Release;
 		};
@@ -394,6 +485,15 @@
 			buildConfigurations = (
 				CE71154C2E6F0AB400BFCB5A /* Debug */,
 				CE71154D2E6F0AB400BFCB5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0A8BBDF2B09000100000005 /* Build configuration list for PBXNativeTarget "StellarixCasinoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0A8BBDF2B09000100000006 /* Debug */,
+				D0A8BBDF2B09000100000007 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
